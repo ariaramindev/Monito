@@ -1,7 +1,7 @@
 
 <div align="center">
   <a href="https://github.com/ariaramin/Monito">
-    <img src="https://github.com/ariaramin/Monito/blob/master/app/src/main/res/drawable/icon.png" alt="Logo" width="200">
+    <img src="https://github.com/ariaramindev/Monito/blob/main/app/src/main/res/drawable/icon.png" alt="Logo" width="200">
   </a>
 
   <h1 align="center">مانیتو</h1>
@@ -15,10 +15,10 @@
 ## پیش نمایش
 <br />
 <p align="center">
-  <img src="https://github.com/ariaramin/Monito/blob/master/previews/Screenshot2.png" width="200" /> 
-  <img src="https://github.com/ariaramin/Monito/blob/master/previews/Screenshot3.png" width="200" />
-  <img src="https://github.com/ariaramin/Monito/blob/master/previews/Screenshot4.png" width="200" />
-  <img src="https://github.com/ariaramin/Monito/blob/master/previews/Screenshot5.png" width="200" />
+  <img src="https://github.com/ariaramindev/Monito/blob/main/previews/Screenshot2.png" width="200" /> 
+  <img src="https://github.com/ariaramindev/Monito/blob/main/previews/Screenshot3.png" width="200" />
+  <img src="https://github.com/ariaramindev/Monito/blob/main/previews/Screenshot4.png" width="200" />
+  <img src="https://github.com/ariaramindev/Monito/blob/main/previews/Screenshot5.png" width="200" />
 </p>
 
 
